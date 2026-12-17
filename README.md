@@ -32,15 +32,27 @@
 
 ---
 
-## ⚡ Who I Am · Independent Quant &amp; AI Systems Builder
+## 📌 Featured Public Repositories (Open Source)
+
+<div align="center">
+
+[![ai-engineering-doctrine](https://github-readme-stats.vercel.app/api/pin/?username=Septoff21&repo=ai-engineering-doctrine&theme=tokyonight&hide_border=true&bg_color=04070D&title_color=00F5D4&icon_color=A855F7&text_color=E2E8F0)](https://github.com/Septoff21/ai-engineering-doctrine)&nbsp;&nbsp;[![quant-null-bench](https://github-readme-stats.vercel.app/api/pin/?username=Septoff21&repo=quant-null-bench&theme=tokyonight&hide_border=true&bg_color=04070D&title_color=00F5D4&icon_color=A855F7&text_color=E2E8F0)](https://github.com/Septoff21/quant-null-bench)
+
+[![Septoff21.github.io](https://github-readme-stats.vercel.app/api/pin/?username=Septoff21&repo=Septoff21.github.io&theme=tokyonight&hide_border=true&bg_color=04070D&title_color=00F5D4&icon_color=A855F7&text_color=E2E8F0)](https://septoff21.github.io/)
+
+</div>
+
+---
+
+## ⚡ Who I Am · Deep AI-Native Builder &amp; Quant Architect
 
 > *"If the universe is an experiment, AI is the device built to preserve experimental precision (negative entropy), while abstract humans keep pouring unknown reagents into the flask."*
 
-I am **DM (Septoff21)** — an independent quantitative trading systems architect &amp; AI-native builder.
-Instead of optimizing curves until they look pretty, every system I build treats **statistical self-deception, look-ahead leakage, and AI hallucination** as primary engineering failure modes.
+I am **DM (Septoff21)** — not a traditional hand-coder, but an **AI-native systems architect** who goes deep on **how AI builds, verifies, and fails**.
+Instead of accepting plausible AI outputs or smooth backtest curves, every system I build enforces **separation of duties, mechanical verification, and zero self-deception**:
 
-- **Quantitative Discipline**: Declarative JSON + DSL strategy assembly (never executing raw LLM-generated code), per-trade R accounting across 5 real cost tiers (`T0–T3`), one-shot locked confirmation years, and **random-entry null controls** on every batch.
-- **AI Collaboration Protocol**: Persistent multi-agent OS with memory constitutions, session-start freshness audits, pre-commit secret/leakage guards, and the strict rule: **`Optimized != Validated`**.
+- **AI Governance Doctrine**: *"Whoever wrote the code never marks its own homework."* Independent grader sessions, 20-point evidence-first checklists, pre-commit secret/artifact gates, and **`Optimized != Validated`**.
+- **Quantitative Discipline**: Declarative JSON + DSL strategy assembly (never executing raw LLM-generated code), per-trade R accounting across 5 real cost tiers (`T0–T3`), SHA-256 locked confirmation years, and **random-entry null controls** on every batch.
 
 ---
 
