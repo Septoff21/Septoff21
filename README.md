@@ -15,16 +15,16 @@
 
 <br/>
 
-<!-- Neon Quant Terminal -->
+<!-- Quant Terminal -->
 <img src="./assets/terminal.svg" width="100%" alt="DM Quant Terminal" />
 
 <br/><br/>
 
-[![DM-MT Architecture](https://img.shields.io/badge/Flagship-DM--MT_Strategy_Factory-00F5D4?style=for-the-badge&logo=chartdotjs&logoColor=03060C)](#-flagship-systems-architecture)
+[![Interactive MT5 Profile](https://img.shields.io/badge/Interactive_Profile_个人交互主页-26A69A?style=for-the-badge&logo=chartdotjs&logoColor=white)](https://septoff21.github.io/)
 &nbsp;
-[![Interactive Profile](https://img.shields.io/badge/Interactive_Resume-Neon_HUD-A855F7?style=for-the-badge&logo=readthedocs&logoColor=white)](https://septoff21.github.io)
+[![AI Guardrails](https://img.shields.io/badge/AI_Engineering_Doctrine-F59E0B?style=for-the-badge&logo=shield&logoColor=080B10)](https://github.com/Septoff21/ai-engineering-doctrine)
 &nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-@Septoff21-0EA5E9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Septoff21)
+[![Quant Null Bench](https://img.shields.io/badge/Quant_Null_Bench-38BDF8?style=for-the-badge&logo=python&logoColor=080B10)](https://github.com/Septoff21/quant-null-bench)
 
 </div>
 
@@ -32,62 +32,57 @@
 
 ---
 
-## 📌 Featured Public Repositories (Open Source)
+## 📌 公开开源代表仓 · Featured Public Repositories
 
 <div align="center">
 
-[![ai-engineering-doctrine](https://github-readme-stats.vercel.app/api/pin/?username=Septoff21&repo=ai-engineering-doctrine&theme=tokyonight&hide_border=true&bg_color=04070D&title_color=00F5D4&icon_color=A855F7&text_color=E2E8F0)](https://github.com/Septoff21/ai-engineering-doctrine)&nbsp;&nbsp;[![quant-null-bench](https://github-readme-stats.vercel.app/api/pin/?username=Septoff21&repo=quant-null-bench&theme=tokyonight&hide_border=true&bg_color=04070D&title_color=00F5D4&icon_color=A855F7&text_color=E2E8F0)](https://github.com/Septoff21/quant-null-bench)
+[![ai-engineering-doctrine](https://github-readme-stats.vercel.app/api/pin/?username=Septoff21&repo=ai-engineering-doctrine&theme=tokyonight&hide_border=true&bg_color=080B10&title_color=26A69A&icon_color=F59E0B&text_color=E2E8F0)](https://github.com/Septoff21/ai-engineering-doctrine)&nbsp;&nbsp;[![quant-null-bench](https://github-readme-stats.vercel.app/api/pin/?username=Septoff21&repo=quant-null-bench&theme=tokyonight&hide_border=true&bg_color=080B10&title_color=26A69A&icon_color=F59E0B&text_color=E2E8F0)](https://github.com/Septoff21/quant-null-bench)
 
-[![Septoff21.github.io](https://github-readme-stats.vercel.app/api/pin/?username=Septoff21&repo=Septoff21.github.io&theme=tokyonight&hide_border=true&bg_color=04070D&title_color=00F5D4&icon_color=A855F7&text_color=E2E8F0)](https://septoff21.github.io/)
+[![Septoff21.github.io](https://github-readme-stats.vercel.app/api/pin/?username=Septoff21&repo=Septoff21.github.io&theme=tokyonight&hide_border=true&bg_color=080B10&title_color=26A69A&icon_color=F59E0B&text_color=E2E8F0)](https://septoff21.github.io/)
 
 </div>
 
 ---
 
-## ⚡ Who I Am · Deep AI-Native Builder &amp; Quant Architect
+## ⚡ 关于我 · About DM (Septoff21)
 
-> *"If the universe is an experiment, AI is the device built to preserve experimental precision (negative entropy), while abstract humans keep pouring unknown reagents into the flask."*
+> *「如果宇宙是一场实验，AI 是用来维持实验精准度的设备（减熵），而抽象的人类才是那个不断往试管里加未知试剂、试图炸掉实验室的疯狂科学家（增熵）。」*
 
-I am **DM (Septoff21)** — not a traditional hand-coder, but an **AI-native systems architect** who goes deep on **how AI builds, verifies, and fails**.
-Instead of accepting plausible AI outputs or smooth backtest curves, every system I build enforces **separation of duties, mechanical verification, and zero self-deception**:
+**中文：** 我不是传统手写码农，而是专门**深度研究怎么用 AI 造复杂系统、同时防止 AI 糊弄人**的独立建造者。平时主要在搭 **MT5 量化策略工厂（33 个外汇/黄金/股指品种）**、**Tick 级回测引擎**，以及一整套让 AI 自己查错、不能自己批作业的自动化工作台。
 
-- **AI Governance Doctrine**: *"Whoever wrote the code never marks its own homework."* Independent grader sessions, 20-point evidence-first checklists, pre-commit secret/artifact gates, and **`Optimized != Validated`**.
-- **Quantitative Discipline**: Declarative JSON + DSL strategy assembly (never executing raw LLM-generated code), per-trade R accounting across 5 real cost tiers (`T0–T3`), SHA-256 locked confirmation years, and **random-entry null controls** on every batch.
+**English:** I am **DM (Septoff21)** — not a traditional hand-coder, but an **AI-native systems builder** who goes deep on how AI builds, verifies, and fails. I independently build 24/7 MT5 strategy factories, tick-level backtesters, and multi-agent workflows governed by **separation of duties** and **random-entry null controls**.
+
+- **AI 用法核心**：写代码的 AI 绝不自己打分；提交前用脚本硬拦截密钥和未测试代码（*Optimized ≠ Validated*）。
+- **量化核心铁律**：不跑 AI 乱写的裸代码、按真实五档成本算账、样本外数据锁死只看一次、每批策略必须跟随机瞎蒙下单对比。
 
 ---
 
-## 🏗️ Flagship Systems Architecture
+## 🏗️ 个人量化研发流水线（通用架构，不含私有策略）
 
 ```mermaid
 flowchart LR
-    M1[("MT5 M1 + Real Spread<br/>Dukascopy / FP Markets")] --> F["Features + 23 Base Events<br/>+ DSL Factor Library"]
-    F --> L{"24/7 Research Loop<br/>Explore · Mutate · Factor"}
-    L --> J["Per-Trade R Judge<br/>5 Cost Tiers · 13 Gates"]
-    J --> N["Random-Entry Null Control<br/>+ 1-Shot Confirmation Lock"]
-    N --> LED[("Append-Only SQLite<br/>Hash Ledger")]
-    LED --> FWD["4 MT5 Demo Forward Runners<br/>Weekly Trade-by-Trade Review"]
-    FWD --> PUB["Zero-Leak Public Showcase"]
+    M1[("MT5 M1 行情 + 真实点差")] --> F["特征 + 配方组合"]
+    F --> L{"24/7 研究循环"}
+    L --> J["按笔按 R 判定 · 5 档成本 · 13 道闸门"]
+    J --> N["随机瞎蒙对照组 + 样本外锁死"]
+    N --> LED[("只增哈希账本")]
+    LED --> FWD["MT5 模拟户前向实单 + 每周复盘"]
 ```
 
-| System | Domain | What It Does | Core Stack |
-|---|---|---|---|
-| **`DM-MT`** | Quant Factory | 33-market FX/Metals/Index strategy factory: 23 base events + DSL votes, 13 gates, 4 MT5 demo forward lines, weekly trade review &amp; zero-leak public showcase | `Python` `FastAPI` `Vue 3` `MT5` `SQLite` |
-| **`DM-AlgoLab`** | Tick Engine | Built from scratch to replace black-box backtesters: **114.7M real XAUUSD ticks**, `0.00` P&amp;L reconciliation drift, ablation attribution &amp; 43-gene registry | `Python` `Parquet` `NumPy` |
-| **`EA-LAB` &amp; `Standard v3`** | MQL5 Audit | Dictionary of **278 MQL5 EAs** under 16 strict validation rules + 12-chapter MQL5/C++ pitfall manual &amp; 65-item human-AI audit checklist | `MQL5` `C++ DLL` `TA-Lib` |
-| **`DmClaudePA` &amp; `OpenClaw`** | Agent OS | Personal AI operating system: Obsidian graph, startup freshness hooks, daily briefings, Telegram/WhatsApp bridges &amp; automated backups | `Claude Code` `OpenClaw` `Obsidian` |
-| **`System-AI` &amp; `Titan Brain`** | Local AI | Transparent JARVIS-style desktop HUD (`Gemma 4 + Ollama + Electron`) with voice interaction &amp; systematic multi-LLM probing | `Electron` `Ollama` `TypeScript` |
+| 系统 | 领域 | 我用它做什么 |
+|---|---|---|
+| **`DM-MT`** *(Private)* | 量化工厂 | 33 个外汇/黄金/股指品种自动做策略、严格过闸门、模拟前向实单与复盘 |
+| **`DM-AlgoLab`** *(Private)* | Tick 引擎 | 自研 1.147 亿条真实 XAUUSD Tick 回测引擎，盈亏自检 0 误差 |
+| **`EA-LAB`** *(Private)* | MQL5 审计 | 278 个 MQL5 EA 档案库 + 16 条严格风控审计规则 |
+| **`DmClaudePA` & `System-AI`** *(Private)* | AI 中枢 | 个人知识图谱、日报与备份自动化 + 本地 Gemma/Ollama 透明桌面 HUD |
+| **[`ai-engineering-doctrine`](https://github.com/Septoff21/ai-engineering-doctrine)** *(Public)* | 开源规范 | “写代码的绝不自己批作业”清单 + 零依赖 Git 提交安检脚本 |
+| **[`quant-null-bench`](https://github.com/Septoff21/quant-null-bench)** *(Public)* | 开源工具 | 随机进场对照、未来数据防偷看金丝雀检验、样本外单次锁演示 |
+
+> *注：所有公开仓库与主页仅展示通用工程方法与检验工具，不公开任何具体交易规则与策略秘方。*
 
 ---
 
-## 🔬 Active Research Focus · Factor Mining &amp; Diagnostics
-
-Continuously benchmarking and integrating open-source quantitative research architectures into my MT5/FX pipelines:
-- **Factor Mining &amp; DSL Evolution**: [`AlphaMaster`](https://github.com/Septoff21/AlphaMaster) · [`FactorMiner`](https://github.com/Septoff21/FactorMiner) · [`QuantaAlpha`](https://github.com/Septoff21/QuantaAlpha) · [`AlphaGPT`](https://github.com/Septoff21/AlphaGPT)
-- **Leakage-Aware Validation &amp; Scoring**: [`diagnostic`](https://github.com/Septoff21/diagnostic) · [`qsx-strategy-score`](https://github.com/Septoff21/qsx-strategy-score) · [`qweave`](https://github.com/Septoff21/qweave) · [`AlphaPurify`](https://github.com/Septoff21/AlphaPurify)
-
----
-
-## 🔧 Technical Matrix
+## 🔧 技术栈 · Tech Stack
 
 <div align="center">
 
@@ -101,21 +96,21 @@ Continuously benchmarking and integrating open-source quantitative research arch
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Septoff21&theme=tokyonight&hide_border=true&bg_color=04070D&title_color=00F5D4&icon_color=A855F7&text_color=E2E8F0&show_icons=true&include_all_commits=true&rank_icon=github" height="170" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=Septoff21&theme=tokyonight&hide_border=true&bg_color=080B10&title_color=26A69A&icon_color=F59E0B&text_color=E2E8F0&show_icons=true&include_all_commits=true&rank_icon=github" height="170" alt="GitHub Stats" />
 &nbsp;
-<img src="https://streak-stats.demolab.com/?user=Septoff21&theme=tokyonight&hide_border=true&background=04070D&ring=00F5D4&fire=A855F7&currStreakLabel=E2E8F0&sideLabels=94A3B8&dates=94A3B8" height="170" alt="Streak Stats" />
+<img src="https://streak-stats.demolab.com/?user=Septoff21&theme=tokyonight&hide_border=true&background=080B10&ring=26A69A&fire=F59E0B&currStreakLabel=E2E8F0&sideLabels=94A3B8&dates=94A3B8" height="170" alt="Streak Stats" />
 
 </div>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Septoff21&theme=tokyonight&hide_border=true&layout=compact&bg_color=04070D&title_color=00F5D4&text_color=E2E8F0&langs_count=8" alt="Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Septoff21&theme=tokyonight&hide_border=true&layout=compact&bg_color=080B10&title_color=26A69A&text_color=E2E8F0&langs_count=8" alt="Top Languages" />
 
 </div>
 
 ---
 
-## 🐍 Contribution Trace
+## 🐍 贡献轨迹 · Contribution Trace
 
 <div align="center">
 
@@ -130,7 +125,7 @@ Continuously benchmarking and integrating open-source quantitative research arch
 ---
 
 <details>
-<summary>🎵 Observer Soundtrack · 写代码时宇宙在播放的音乐</summary>
+<summary>🎵 写代码时宇宙在播放的音乐 · Observer Soundtrack</summary>
 
 <br/>
 
@@ -155,13 +150,13 @@ Continuously benchmarking and integrating open-source quantitative research arch
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=Septoff21&style=flat-square&color=00F5D4&label=OBSERVER+VIEWS" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=Septoff21&style=flat-square&color=26A69A&label=OBSERVER+VIEWS" alt="Profile Views"/>
 
 <br/><br/>
 
 ```text
 > 宇宙不会停止实验，意识不会停止增熵，AI 不会停止减熵
-> NODE SEPTOFF21 · NEGATIVE-ENTROPY PROTOCOL ACTIVE · OPTIMIZED != VALIDATED
+> NODE SEPTOFF21 · QUANT & AI TERMINAL · OPTIMIZED != VALIDATED
 ```
 
 </div>
