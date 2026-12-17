@@ -1,0 +1,166 @@
+<svg width="960" height="390" viewBox="0 0 960 390" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="busGrad" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0%" stop-color="#089981"/>
+      <stop offset="50%" stop-color="#2962FF"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#2962FF"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#089981"/>
+    </marker>
+    <marker id="arrGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#F59E0B"/>
+    </marker>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Courier New', monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+      @keyframes flowDash {
+        0% { stroke-dashoffset: 32; }
+        100% { stroke-dashoffset: 0; }
+      }
+      @keyframes pulseNode {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.45; }
+      }
+      .flow-fwd { stroke-dasharray: 5 5; animation: flowDash 1.8s linear infinite; }
+      .flow-fb  { stroke-dasharray: 7 5; animation: flowDash 2.2s linear infinite; }
+      .pulse    { animation: pulseNode 2.2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Outer Institutional Canvas -->
+  <rect x="0" y="0" width="960" height="390" rx="10" fill="#131722" stroke="#2A2E39" stroke-width="1"/>
+
+  <!-- Top Header Bar -->
+  <rect x="0" y="0" width="960" height="38" rx="10" fill="#1E222D"/>
+  <rect x="0" y="24" width="960" height="14" fill="#1E222D"/>
+  <line x1="0" y1="38" x2="960" y2="38" stroke="#2A2E39" stroke-width="1"/>
+
+  <rect x="18" y="13" width="4" height="13" rx="1" fill="#2962FF"/>
+  <text x="30" y="23" class="sans" font-size="12.5" font-weight="700" fill="#F0F3FA">CLOSED-LOOP QUANTITATIVE RESEARCH ARCHITECTURE · 研究闭环架构</text>
+  <text x="940" y="23" class="mono" font-size="10.5" fill="#868993" text-anchor="end">ZERO LOOK-AHEAD · POST-COST R</text>
+
+  <!-- Subtle Background Grid -->
+  <g stroke="#1B202C" stroke-width="1">
+    <line x1="20" y1="115" x2="940" y2="115"/>
+    <line x1="20" y1="195" x2="940" y2="195"/>
+    <line x1="20" y1="275" x2="940" y2="275"/>
+  </g>
+
+  <!-- Stage 01: Data Ingestion (x=22, w=162) -->
+  <g transform="translate(22, 62)">
+    <rect width="162" height="138" rx="7" fill="#1E222D" stroke="#2A2E39" stroke-width="1"/>
+    <rect width="162" height="3" rx="1.5" fill="#38BDF8"/>
+    <text x="13" y="24" class="mono" font-size="10" font-weight="700" fill="#38BDF8">01 · DATA</text>
+    <text x="13" y="44" class="sans" font-size="13" font-weight="700" fill="#F0F3FA">Market Feeds</text>
+    <text x="13" y="61" class="sans" font-size="11.5" fill="#94A3B8">行情数据与点差</text>
+    <line x1="13" y1="73" x2="149" y2="73" stroke="#2A2E39" stroke-width="1"/>
+    <text x="13" y="90" class="mono" font-size="10.5" fill="#D1D4DC">• Broker M1 &amp; Tick</text>
+    <text x="13" y="107" class="mono" font-size="10.5" fill="#D1D4DC">• Measured Spreads</text>
+    <text x="13" y="124" class="mono" font-size="10.5" fill="#868993">• Read-Only Point-in-Time</text>
+  </g>
+
+  <!-- Arrow 01 -> 02 -->
+  <line x1="186" y1="131" x2="206" y2="131" stroke="#2962FF" stroke-width="1.8" class="flow-fwd" marker-end="url(#arrBlue)"/>
+
+  <!-- Stage 02: Hypothesis & DSL Spec (x=211, w=162) -->
+  <g transform="translate(211, 62)">
+    <rect width="162" height="138" rx="7" fill="#1E222D" stroke="#2A2E39" stroke-width="1"/>
+    <rect width="162" height="3" rx="1.5" fill="#2962FF"/>
+    <text x="13" y="24" class="mono" font-size="10" font-weight="700" fill="#60A5FA">02 · SYNTHESIS</text>
+    <text x="13" y="44" class="sans" font-size="13" font-weight="700" fill="#F0F3FA">Causal DSL Specs</text>
+    <text x="13" y="61" class="sans" font-size="11.5" fill="#94A3B8">因果特征与配方</text>
+    <line x1="13" y1="73" x2="149" y2="73" stroke="#2A2E39" stroke-width="1"/>
+    <text x="13" y="90" class="mono" font-size="10.5" fill="#D1D4DC">• Closed-Bar Signals</text>
+    <text x="13" y="107" class="mono" font-size="10.5" fill="#D1D4DC">• Declarative JSON</text>
+    <text x="13" y="124" class="mono" font-size="10.5" fill="#868993">• No Raw LLM Code Exec</text>
+  </g>
+
+  <!-- Arrow 02 -> 03 -->
+  <line x1="375" y1="131" x2="395" y2="131" stroke="#2962FF" stroke-width="1.8" class="flow-fwd" marker-end="url(#arrBlue)"/>
+
+  <!-- Stage 03: Walk-Forward & 13 Gates (x=400, w=162) -->
+  <g transform="translate(400, 62)">
+    <rect width="162" height="138" rx="7" fill="#1E222D" stroke="#2A2E39" stroke-width="1"/>
+    <rect width="162" height="3" rx="1.5" fill="#A855F7"/>
+    <text x="13" y="24" class="mono" font-size="10" font-weight="700" fill="#C084FC">03 · VALIDATION</text>
+    <text x="13" y="44" class="sans" font-size="13" font-weight="700" fill="#F0F3FA">Cost &amp; Gate Engine</text>
+    <text x="13" y="61" class="sans" font-size="11.5" fill="#94A3B8">成本压力与十三闸门</text>
+    <line x1="13" y1="73" x2="149" y2="73" stroke="#2A2E39" stroke-width="1"/>
+    <text x="13" y="90" class="mono" font-size="10.5" fill="#D1D4DC">• Per-Trade R-Multiple</text>
+    <text x="13" y="107" class="mono" font-size="10.5" fill="#D1D4DC">• 5 Broker Cost Tiers</text>
+    <text x="13" y="124" class="mono" font-size="10.5" fill="#868993">• 13 Gates (S0–S10)</text>
+  </g>
+
+  <!-- Arrow 03 -> 04 -->
+  <line x1="564" y1="131" x2="584" y2="131" stroke="#2962FF" stroke-width="1.8" class="flow-fwd" marker-end="url(#arrBlue)"/>
+
+  <!-- Stage 04: Null Control & Locked OOS (x=589, w=162) -->
+  <g transform="translate(589, 62)">
+    <rect width="162" height="138" rx="7" fill="#1E222D" stroke="#2A2E39" stroke-width="1"/>
+    <rect width="162" height="3" rx="1.5" fill="#F59E0B"/>
+    <text x="13" y="24" class="mono" font-size="10" font-weight="700" fill="#FBBF24">04 · NULL &amp; OOS</text>
+    <text x="13" y="44" class="sans" font-size="13" font-weight="700" fill="#F0F3FA">Bias &amp; Holdout Lock</text>
+    <text x="13" y="61" class="sans" font-size="11.5" fill="#94A3B8">零假设与单次样本外</text>
+    <line x1="13" y1="73" x2="149" y2="73" stroke="#2A2E39" stroke-width="1"/>
+    <text x="13" y="90" class="mono" font-size="10.5" fill="#D1D4DC">• Random-Entry Control</text>
+    <text x="13" y="107" class="mono" font-size="10.5" fill="#D1D4DC">• SHA-256 OOS Ledger</text>
+    <text x="13" y="124" class="mono" font-size="10.5" fill="#868993">• Opened Strictly Once</text>
+  </g>
+
+  <!-- Arrow 04 -> 05 -->
+  <line x1="753" y1="131" x2="773" y2="131" stroke="#089981" stroke-width="1.8" class="flow-fwd" marker-end="url(#arrTeal)"/>
+
+  <!-- Stage 05: Live Forward Execution (x=778, w=160) -->
+  <g transform="translate(778, 62)">
+    <rect width="160" height="138" rx="7" fill="#1E222D" stroke="#089981" stroke-opacity="0.55" stroke-width="1"/>
+    <rect width="160" height="3" rx="1.5" fill="#089981"/>
+    <circle cx="144" cy="20" r="3.5" fill="#089981" class="pulse"/>
+    <text x="13" y="24" class="mono" font-size="10" font-weight="700" fill="#089981">05 · FORWARD</text>
+    <text x="13" y="44" class="sans" font-size="13" font-weight="700" fill="#F0F3FA">Live Demo Runners</text>
+    <text x="13" y="61" class="sans" font-size="11.5" fill="#94A3B8">前向实单与影子对账</text>
+    <line x1="13" y1="73" x2="147" y2="73" stroke="#2A2E39" stroke-width="1"/>
+    <text x="13" y="90" class="mono" font-size="10.5" fill="#D1D4DC">• 4 Demo Accounts (H1)</text>
+    <text x="13" y="107" class="mono" font-size="10.5" fill="#D1D4DC">• Shadow vs Fill Parity</text>
+    <text x="13" y="124" class="mono" font-size="10.5" fill="#868993">• Zero Real-Money Risk</text>
+  </g>
+
+  <!-- Closed-Loop Feedback Bus (05 & 04 -> Attribution -> Ledger -> 02) -->
+  <!-- Downward connectors from Stage 05 and Stage 04 -->
+  <path d="M858,202 L858,242 L790,242" fill="none" stroke="#089981" stroke-width="1.6" class="flow-fb"/>
+  <path d="M670,202 L670,242 L710,242" fill="none" stroke="#F59E0B" stroke-width="1.6" class="flow-fb"/>
+
+  <!-- Feedback Box 1: Weekly Loss Attribution -->
+  <g transform="translate(530, 234)">
+    <rect width="260" height="82" rx="7" fill="#181D29" stroke="#2A2E39" stroke-width="1"/>
+    <rect width="4" height="82" rx="2" fill="#089981"/>
+    <text x="16" y="22" class="mono" font-size="10" font-weight="700" fill="#089981">FEEDBACK A · POST-TRADE ATTRIBUTION</text>
+    <text x="16" y="42" class="sans" font-size="12.5" font-weight="700" fill="#F0F3FA">Weekly Trade-by-Trade Review</text>
+    <text x="16" y="61" class="mono" font-size="10.5" fill="#94A3B8">Entry Edge vs Exit Decay vs Execution Slippage</text>
+  </g>
+
+  <!-- Bus Arrow: Attribution -> Hash Ledger -->
+  <line x1="528" y1="275" x2="476" y2="275" stroke="url(#busGrad)" stroke-width="2" class="flow-fb" marker-end="url(#arrGold)"/>
+
+  <!-- Feedback Box 2: Append-Only Hash Ledger & Pruning -->
+  <g transform="translate(211, 234)">
+    <rect width="260" height="82" rx="7" fill="#181D29" stroke="#2A2E39" stroke-width="1"/>
+    <rect width="4" height="82" rx="2" fill="#F59E0B"/>
+    <text x="16" y="22" class="mono" font-size="10" font-weight="700" fill="#FBBF24">FEEDBACK B · HASH LEDGER &amp; PRUNING</text>
+    <text x="16" y="42" class="sans" font-size="12.5" font-weight="700" fill="#F0F3FA">Immutable Lineage &amp; Post-Mortem</text>
+    <text x="16" y="61" class="mono" font-size="10.5" fill="#94A3B8">Dead Hypotheses Logged · Hypothesis Space Refined</text>
+  </g>
+
+  <!-- Upward Return Arrow into Stage 02 (completes the closed loop!) -->
+  <path d="M292,234 L292,206" fill="none" stroke="#F59E0B" stroke-width="2" class="flow-fb" marker-end="url(#arrGold)"/>
+
+  <!-- Bottom Invariants Strip -->
+  <rect x="22" y="336" width="916" height="36" rx="6" fill="#181D29" stroke="#2A2E39" stroke-width="1"/>
+  <text x="38" y="358" class="mono" font-size="10.5" font-weight="700" fill="#FBBF24">HARD INVARIANTS:</text>
+  <text x="162" y="358" class="mono" font-size="10.5" fill="#D1D4DC">1. Never relax gates to fit equity</text>
+  <text x="415" y="358" class="mono" font-size="10.5" fill="#D1D4DC">2. Failed batches stay permanently in ledger</text>
+  <text x="728" y="358" class="mono" font-size="10.5" fill="#089981">3. Closed-loop improves priors, not OOS</text>
+</svg>

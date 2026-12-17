@@ -39,15 +39,11 @@ My work emphasizes **zero look-ahead leakage**, **conservative broker-measured t
 
 ---
 
-### Research Pipeline · 研究闭环
+### Research Closed-Loop Architecture · 研究闭环架构
 
-```mermaid
-flowchart LR
-    D[("Broker M1 / Tick Data")] --> F["Causal Features & DSL Specs"]
-    F --> J["Per-Trade R Judge · 5 Cost Tiers · 13 Gates"]
-    J --> N["Random-Entry Null Control & Locked OOS Year"]
-    N --> E["Forward Demo Execution & Weekly Attribution"]
-```
+<div align="center">
+  <img src="./assets/research-loop.svg" width="100%" alt="Closed-Loop Quantitative Research Architecture" />
+</div>
 
 ---
 
