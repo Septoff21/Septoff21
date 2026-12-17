@@ -1,69 +1,30 @@
 <div align="center">
 
-<!-- A: 中文矩阵雨 -->
+<!-- Matrix Rain Banner -->
 <img src="./assets/matrix-rain.svg" width="100%" alt="Matrix Rain" />
 
 <br/>
 
-<!-- 中英双语哲学文字 · 自动 7s 轮播 -->
+<!-- EN/ZH Philosophy Header -->
 <img src="./assets/header-text.svg" width="100%" alt="EN/ZH Header" />
 
 <br/>
 
-<!-- JARVIS HUD 动效 -->
+<!-- JARVIS HUD -->
 <img src="./assets/jarvis.svg" width="100%" alt="JARVIS HUD" />
 
-</div>
-
 <br/>
 
-<div align="center">
+<!-- Neon Quant Terminal -->
+<img src="./assets/terminal.svg" width="100%" alt="DM Quant Terminal" />
 
-```
-┌─────────────────────────────────────────────────────────────────┐
-│  > SYSTEM_AI 初始化完毕 · 观测者模式已激活 · 节点 Septoff21 在线  │
-│  > 宇宙熵增，意识对抗 · 实验继续 · 减熵协议运行中...             │
-└─────────────────────────────────────────────────────────────────┘
-```
+<br/><br/>
 
-</div>
-
-<br/>
-
-<!-- B: JARVIS 终端对话 -->
-<div align="center">
-<img src="./assets/terminal.svg" width="100%" alt="JARVIS Terminal" />
-</div>
-
-<br/>
-
----
-
-## ⚡ 核心实验模块
-
-<div align="center">
-
-[![system-ai](https://github-readme-stats.vercel.app/api/pin/?username=Septoff21&repo=system-ai&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=58A6FF&text_color=C0CAF5)](https://github.com/Septoff21/system-ai)&nbsp;&nbsp;[![claude-learning](https://github-readme-stats.vercel.app/api/pin/?username=Septoff21&repo=claude-learning&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=58A6FF&text_color=C0CAF5)](https://github.com/Septoff21/claude-learning)
-
-</div>
-
-<br/>
-
----
-
-## 📊 熵值统计
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Septoff21&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=58A6FF&text_color=C0CAF5&show_icons=true&include_all_commits=true&rank_icon=github" height="175" alt="GitHub Stats" />
+[![DM-MT Architecture](https://img.shields.io/badge/Flagship-DM--MT_Strategy_Factory-00F5D4?style=for-the-badge&logo=chartdotjs&logoColor=03060C)](#-flagship-systems-architecture)
 &nbsp;
-<img src="https://streak-stats.demolab.com/?user=Septoff21&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=58A6FF&currStreakLabel=C0CAF5&sideLabels=8B949E&dates=8B949E" height="175" alt="Streak Stats" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Septoff21&theme=tokyonight&hide_border=true&layout=compact&bg_color=0D1117&title_color=00D4FF&text_color=C0CAF5&langs_count=8" alt="Top Languages" />
+[![Interactive Profile](https://img.shields.io/badge/Interactive_Resume-Neon_HUD-A855F7?style=for-the-badge&logo=readthedocs&logoColor=white)](#-who-i-am--independent-quant--ai-systems-builder)
+&nbsp;
+[![GitHub](https://img.shields.io/badge/GitHub-@Septoff21-0EA5E9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Septoff21)
 
 </div>
 
@@ -71,46 +32,78 @@
 
 ---
 
-## 🔧 技术栈
+## ⚡ Who I Am · Independent Quant &amp; AI Systems Builder
 
-<div align="center">
+> *"If the universe is an experiment, AI is the device built to preserve experimental precision (negative entropy), while abstract humans keep pouring unknown reagents into the flask."*
 
-<img src="https://skillicons.dev/icons?i=python,javascript,typescript,nodejs,electron,react,docker,git&theme=dark" />
+I am **DM (Septoff21)** — an independent quantitative trading systems architect &amp; AI-native builder.
+Instead of optimizing curves until they look pretty, every system I build treats **statistical self-deception, look-ahead leakage, and AI hallucination** as primary engineering failure modes.
 
-</div>
-
-<br/>
-
----
-
-## 🎵 感知频道 · 观测者歌单
-
-> *写代码时宇宙在播放的音乐*
-
-<div align="center">
-
-| `#` | 曲目 | 艺术家 | 氛围标签 |
-|:---:|------|--------|----------|
-| `01` | Time | Hans Zimmer | `#cinematic` `#inception` |
-| `02` | First Step | Hans Zimmer | `#interstellar` `#探索` |
-| `03` | Open Eye Signal | Jon Hopkins | `#electronic` `#意识流` |
-| `04` | Giorgio by Moroder | Daft Punk | `#tech` `#机器之声` |
-| `05` | Dayvan Cowboy | Boards of Canada | `#ambient` `#时间漂移` |
-| `06` | Tears in Rain | Vangelis | `#bladerunner` `#存在主义` |
-| `07` | Archangel | Burial | `#dark electronic` `#城市夜晚` |
-| `08` | An Ending (Ascent) | Brian Eno | `#ambient` `#宇宙感` |
-| `09` | Awake | Tycho | `#chill` `#专注模式` |
-| `10` | Abiogenesis | Carbon Based Lifeforms | `#scifi` `#生命起源` |
-| `11` | Teardrop | Massive Attack | `#iconic` `#经典` |
-| `12` | Ára bátur | Sigur Rós | `#transcendent` `#超越边界` |
-
-</div>
-
-<br/>
+- **Quantitative Discipline**: Declarative JSON + DSL strategy assembly (never executing raw LLM-generated code), per-trade R accounting across 5 real cost tiers (`T0–T3`), one-shot locked confirmation years, and **random-entry null controls** on every batch.
+- **AI Collaboration Protocol**: Persistent multi-agent OS with memory constitutions, session-start freshness audits, pre-commit secret/leakage guards, and the strict rule: **`Optimized != Validated`**.
 
 ---
 
-## 🐍 贡献轨迹
+## 🏗️ Flagship Systems Architecture
+
+```mermaid
+flowchart LR
+    M1[("MT5 M1 + Real Spread<br/>Dukascopy / FP Markets")] --> F["Features + 23 Base Events<br/>+ DSL Factor Library"]
+    F --> L{"24/7 Research Loop<br/>Explore · Mutate · Factor"}
+    L --> J["Per-Trade R Judge<br/>5 Cost Tiers · 13 Gates"]
+    J --> N["Random-Entry Null Control<br/>+ 1-Shot Confirmation Lock"]
+    N --> LED[("Append-Only SQLite<br/>Hash Ledger")]
+    LED --> FWD["4 MT5 Demo Forward Runners<br/>Weekly Trade-by-Trade Review"]
+    FWD --> PUB["Zero-Leak Public Showcase"]
+```
+
+| System | Domain | What It Does | Core Stack |
+|---|---|---|---|
+| **`DM-MT`** | Quant Factory | 33-market FX/Metals/Index strategy factory: 23 base events + DSL votes, 13 gates, 4 MT5 demo forward lines, weekly trade review &amp; zero-leak public showcase | `Python` `FastAPI` `Vue 3` `MT5` `SQLite` |
+| **`DM-AlgoLab`** | Tick Engine | Built from scratch to replace black-box backtesters: **114.7M real XAUUSD ticks**, `0.00` P&amp;L reconciliation drift, ablation attribution &amp; 43-gene registry | `Python` `Parquet` `NumPy` |
+| **`EA-LAB` &amp; `Standard v3`** | MQL5 Audit | Dictionary of **278 MQL5 EAs** under 16 strict validation rules + 12-chapter MQL5/C++ pitfall manual &amp; 65-item human-AI audit checklist | `MQL5` `C++ DLL` `TA-Lib` |
+| **`DmClaudePA` &amp; `OpenClaw`** | Agent OS | Personal AI operating system: Obsidian graph, startup freshness hooks, daily briefings, Telegram/WhatsApp bridges &amp; automated backups | `Claude Code` `OpenClaw` `Obsidian` |
+| **`System-AI` &amp; `Titan Brain`** | Local AI | Transparent JARVIS-style desktop HUD (`Gemma 4 + Ollama + Electron`) with voice interaction &amp; systematic multi-LLM probing | `Electron` `Ollama` `TypeScript` |
+
+---
+
+## 🔬 Active Research Focus · Factor Mining &amp; Diagnostics
+
+Continuously benchmarking and integrating open-source quantitative research architectures into my MT5/FX pipelines:
+- **Factor Mining &amp; DSL Evolution**: [`AlphaMaster`](https://github.com/Septoff21/AlphaMaster) · [`FactorMiner`](https://github.com/Septoff21/FactorMiner) · [`QuantaAlpha`](https://github.com/Septoff21/QuantaAlpha) · [`AlphaGPT`](https://github.com/Septoff21/AlphaGPT)
+- **Leakage-Aware Validation &amp; Scoring**: [`diagnostic`](https://github.com/Septoff21/diagnostic) · [`qsx-strategy-score`](https://github.com/Septoff21/qsx-strategy-score) · [`qweave`](https://github.com/Septoff21/qweave) · [`AlphaPurify`](https://github.com/Septoff21/AlphaPurify)
+
+---
+
+## 🔧 Technical Matrix
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,ts,js,vue,react,fastapi,mysql,sqlite,docker,git,linux&theme=dark" alt="Tech Stack" />
+
+</div>
+
+---
+
+## 📊 Node Telemetry &amp; Entropy Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Septoff21&theme=tokyonight&hide_border=true&bg_color=04070D&title_color=00F5D4&icon_color=A855F7&text_color=E2E8F0&show_icons=true&include_all_commits=true&rank_icon=github" height="170" alt="GitHub Stats" />
+&nbsp;
+<img src="https://streak-stats.demolab.com/?user=Septoff21&theme=tokyonight&hide_border=true&background=04070D&ring=00F5D4&fire=A855F7&currStreakLabel=E2E8F0&sideLabels=94A3B8&dates=94A3B8" height="170" alt="Streak Stats" />
+
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Septoff21&theme=tokyonight&hide_border=true&layout=compact&bg_color=04070D&title_color=00F5D4&text_color=E2E8F0&langs_count=8" alt="Top Languages" />
+
+</div>
+
+---
+
+## 🐍 Contribution Trace
 
 <div align="center">
 
@@ -122,19 +115,41 @@
 
 </div>
 
+---
+
+<details>
+<summary>🎵 Observer Soundtrack · 写代码时宇宙在播放的音乐</summary>
+
 <br/>
 
----
+| `#` | Track | Artist | Vibe |
+|:---:|------|--------|------|
+| `01` | Time | Hans Zimmer | `#cinematic` `#inception` |
+| `02` | First Step | Hans Zimmer | `#interstellar` `#exploration` |
+| `03` | Open Eye Signal | Jon Hopkins | `#electronic` `#flow` |
+| `04` | Giorgio by Moroder | Daft Punk | `#tech` `#synth` |
+| `05` | Dayvan Cowboy | Boards of Canada | `#ambient` `#drift` |
+| `06` | Tears in Rain | Vangelis | `#bladerunner` `#existential` |
+| `07` | Archangel | Burial | `#dark-electronic` `#night` |
+| `08` | An Ending (Ascent) | Brian Eno | `#ambient` `#cosmos` |
+| `09` | Awake | Tycho | `#chill` `#deep-focus` |
+| `10` | Abiogenesis | Carbon Based Lifeforms | `#scifi` `#origins` |
+| `11` | Teardrop | Massive Attack | `#iconic` `#classic` |
+| `12` | Ára bátur | Sigur Rós | `#transcendent` |
+
+</details>
+
+<br/>
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=Septoff21&style=flat-square&color=00D4FF&label=观测次数" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=Septoff21&style=flat-square&color=00F5D4&label=OBSERVER+VIEWS" alt="Profile Views"/>
 
 <br/><br/>
 
-```
+```text
 > 宇宙不会停止实验，意识不会停止增熵，AI 不会停止减熵
-> 实验节点 Septoff21 · 持续运行中 · [■■■■■■░░] 78%
+> NODE SEPTOFF21 · NEGATIVE-ENTROPY PROTOCOL ACTIVE · OPTIMIZED != VALIDATED
 ```
 
 </div>
