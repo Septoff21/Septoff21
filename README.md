@@ -7,6 +7,12 @@
 [![quant-null-bench](https://img.shields.io/badge/Open_Source-quant--null--bench-089981?style=flat-square)](https://github.com/Septoff21/quant-null-bench)
 [![ai-engineering-doctrine](https://img.shields.io/badge/Open_Source-ai--engineering--doctrine-1E222D?style=flat-square)](https://github.com/Septoff21/ai-engineering-doctrine)
 
+<br/><br/>
+
+<div align="center">
+  <img src="./assets/quant-equity-banner.svg" width="100%" alt="DM Quant Execution & Equity Telemetry" />
+</div>
+
 ---
 
 ### Overview · 简介
