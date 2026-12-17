@@ -22,7 +22,7 @@
 
 [![DM-MT Architecture](https://img.shields.io/badge/Flagship-DM--MT_Strategy_Factory-00F5D4?style=for-the-badge&logo=chartdotjs&logoColor=03060C)](#-flagship-systems-architecture)
 &nbsp;
-[![Interactive Profile](https://img.shields.io/badge/Interactive_Resume-Neon_HUD-A855F7?style=for-the-badge&logo=readthedocs&logoColor=white)](#-who-i-am--independent-quant--ai-systems-builder)
+[![Interactive Profile](https://img.shields.io/badge/Interactive_Resume-Neon_HUD-A855F7?style=for-the-badge&logo=readthedocs&logoColor=white)](https://septoff21.github.io)
 &nbsp;
 [![GitHub](https://img.shields.io/badge/GitHub-@Septoff21-0EA5E9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Septoff21)
 
