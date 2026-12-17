@@ -56,11 +56,11 @@
     <rect width="162" height="3" rx="1.5" fill="#38BDF8"/>
     <text x="13" y="24" class="mono" font-size="10" font-weight="700" fill="#38BDF8">01 · DATA</text>
     <text x="13" y="44" class="sans" font-size="13" font-weight="700" fill="#F0F3FA">Market Feeds</text>
-    <text x="13" y="61" class="sans" font-size="11.5" fill="#94A3B8">行情数据与点差</text>
+    <text x="13" y="61" class="sans" font-size="11.5" fill="#A1A7B3">行情数据与点差</text>
     <line x1="13" y1="73" x2="149" y2="73" stroke="#2A2E39" stroke-width="1"/>
-    <text x="13" y="90" class="mono" font-size="10.5" fill="#D1D4DC">• Broker M1 &amp; Tick</text>
-    <text x="13" y="107" class="mono" font-size="10.5" fill="#D1D4DC">• Measured Spreads</text>
-    <text x="13" y="124" class="mono" font-size="10.5" fill="#868993">• Read-Only Point-in-Time</text>
+    <text x="13" y="90" class="mono" font-size="10.5" fill="#E2E8F0">• Broker M1 &amp; Tick</text>
+    <text x="13" y="107" class="mono" font-size="10.5" fill="#E2E8F0">• Measured Spreads</text>
+    <text x="13" y="124" class="mono" font-size="10.5" fill="#94A3B8">• Read-Only Point-in-Time</text>
   </g>
 
   <!-- Arrow 01 -> 02 -->
@@ -72,11 +72,11 @@
     <rect width="162" height="3" rx="1.5" fill="#2962FF"/>
     <text x="13" y="24" class="mono" font-size="10" font-weight="700" fill="#60A5FA">02 · SYNTHESIS</text>
     <text x="13" y="44" class="sans" font-size="13" font-weight="700" fill="#F0F3FA">Causal DSL Specs</text>
-    <text x="13" y="61" class="sans" font-size="11.5" fill="#94A3B8">因果特征与配方</text>
+    <text x="13" y="61" class="sans" font-size="11.5" fill="#A1A7B3">因果特征与配方</text>
     <line x1="13" y1="73" x2="149" y2="73" stroke="#2A2E39" stroke-width="1"/>
-    <text x="13" y="90" class="mono" font-size="10.5" fill="#D1D4DC">• Closed-Bar Signals</text>
-    <text x="13" y="107" class="mono" font-size="10.5" fill="#D1D4DC">• Declarative JSON</text>
-    <text x="13" y="124" class="mono" font-size="10.5" fill="#868993">• No Raw LLM Code Exec</text>
+    <text x="13" y="90" class="mono" font-size="10.5" fill="#E2E8F0">• Closed-Bar Signals</text>
+    <text x="13" y="107" class="mono" font-size="10.5" fill="#E2E8F0">• Declarative JSON</text>
+    <text x="13" y="124" class="mono" font-size="10.5" fill="#94A3B8">• No Raw LLM Code Exec</text>
   </g>
 
   <!-- Arrow 02 -> 03 -->
@@ -88,11 +88,11 @@
     <rect width="162" height="3" rx="1.5" fill="#A855F7"/>
     <text x="13" y="24" class="mono" font-size="10" font-weight="700" fill="#C084FC">03 · VALIDATION</text>
     <text x="13" y="44" class="sans" font-size="13" font-weight="700" fill="#F0F3FA">Cost &amp; Gate Engine</text>
-    <text x="13" y="61" class="sans" font-size="11.5" fill="#94A3B8">成本压力与十三闸门</text>
+    <text x="13" y="61" class="sans" font-size="11.5" fill="#A1A7B3">成本压力与十三闸门</text>
     <line x1="13" y1="73" x2="149" y2="73" stroke="#2A2E39" stroke-width="1"/>
-    <text x="13" y="90" class="mono" font-size="10.5" fill="#D1D4DC">• Per-Trade R-Multiple</text>
-    <text x="13" y="107" class="mono" font-size="10.5" fill="#D1D4DC">• 5 Broker Cost Tiers</text>
-    <text x="13" y="124" class="mono" font-size="10.5" fill="#868993">• 13 Gates (S0–S10)</text>
+    <text x="13" y="90" class="mono" font-size="10.5" fill="#E2E8F0">• Per-Trade R-Multiple</text>
+    <text x="13" y="107" class="mono" font-size="10.5" fill="#E2E8F0">• 5 Broker Cost Tiers</text>
+    <text x="13" y="124" class="mono" font-size="10.5" fill="#94A3B8">• 13 Gates (S0–S10)</text>
   </g>
 
   <!-- Arrow 03 -> 04 -->
@@ -104,11 +104,11 @@
     <rect width="162" height="3" rx="1.5" fill="#F59E0B"/>
     <text x="13" y="24" class="mono" font-size="10" font-weight="700" fill="#FBBF24">04 · NULL &amp; OOS</text>
     <text x="13" y="44" class="sans" font-size="13" font-weight="700" fill="#F0F3FA">Bias &amp; Holdout Lock</text>
-    <text x="13" y="61" class="sans" font-size="11.5" fill="#94A3B8">零假设与单次样本外</text>
+    <text x="13" y="61" class="sans" font-size="11.5" fill="#A1A7B3">零假设与单次样本外</text>
     <line x1="13" y1="73" x2="149" y2="73" stroke="#2A2E39" stroke-width="1"/>
-    <text x="13" y="90" class="mono" font-size="10.5" fill="#D1D4DC">• Random-Entry Control</text>
-    <text x="13" y="107" class="mono" font-size="10.5" fill="#D1D4DC">• SHA-256 OOS Ledger</text>
-    <text x="13" y="124" class="mono" font-size="10.5" fill="#868993">• Opened Strictly Once</text>
+    <text x="13" y="90" class="mono" font-size="10.5" fill="#E2E8F0">• Random-Entry Control</text>
+    <text x="13" y="107" class="mono" font-size="10.5" fill="#E2E8F0">• SHA-256 OOS Ledger</text>
+    <text x="13" y="124" class="mono" font-size="10.5" fill="#94A3B8">• Opened Strictly Once</text>
   </g>
 
   <!-- Arrow 04 -> 05 -->
@@ -121,11 +121,11 @@
     <circle cx="144" cy="20" r="3.5" fill="#089981" class="pulse"/>
     <text x="13" y="24" class="mono" font-size="10" font-weight="700" fill="#089981">05 · FORWARD</text>
     <text x="13" y="44" class="sans" font-size="13" font-weight="700" fill="#F0F3FA">Live Demo Runners</text>
-    <text x="13" y="61" class="sans" font-size="11.5" fill="#94A3B8">前向实单与影子对账</text>
+    <text x="13" y="61" class="sans" font-size="11.5" fill="#A1A7B3">前向实单与影子对账</text>
     <line x1="13" y1="73" x2="147" y2="73" stroke="#2A2E39" stroke-width="1"/>
-    <text x="13" y="90" class="mono" font-size="10.5" fill="#D1D4DC">• 4 Demo Accounts (H1)</text>
-    <text x="13" y="107" class="mono" font-size="10.5" fill="#D1D4DC">• Shadow vs Fill Parity</text>
-    <text x="13" y="124" class="mono" font-size="10.5" fill="#868993">• Zero Real-Money Risk</text>
+    <text x="13" y="90" class="mono" font-size="10.5" fill="#E2E8F0">• 4 Demo Accounts (H1)</text>
+    <text x="13" y="107" class="mono" font-size="10.5" fill="#E2E8F0">• Shadow vs Fill Parity</text>
+    <text x="13" y="124" class="mono" font-size="10.5" fill="#94A3B8">• Zero Real-Money Risk</text>
   </g>
 
   <!-- Closed-Loop Feedback Bus (05 & 04 -> Attribution -> Ledger -> 02) -->

@@ -51,7 +51,7 @@ My work emphasizes **zero look-ahead leakage**, **conservative broker-measured t
 
 <div align="center">
 
-[![quant-null-bench](https://github-readme-stats.vercel.app/api/pin/?username=Septoff21&repo=quant-null-bench&theme=dark&hide_border=true&bg_color=131722&title_color=2962FF&icon_color=089981&text_color=D1D4DC)](https://github.com/Septoff21/quant-null-bench)&nbsp;&nbsp;[![ai-engineering-doctrine](https://github-readme-stats.vercel.app/api/pin/?username=Septoff21&repo=ai-engineering-doctrine&theme=dark&hide_border=true&bg_color=131722&title_color=2962FF&icon_color=089981&text_color=D1D4DC)](https://github.com/Septoff21/ai-engineering-doctrine)
+[![quant-null-bench](https://github-readme-stats.vercel.app/api/pin/?username=Septoff21&repo=quant-null-bench&theme=dark&bg_color=131722&border_color=2A2E39&title_color=2962FF&icon_color=089981&text_color=D1D4DC)](https://github.com/Septoff21/quant-null-bench)&nbsp;&nbsp;[![ai-engineering-doctrine](https://github-readme-stats.vercel.app/api/pin/?username=Septoff21&repo=ai-engineering-doctrine&theme=dark&bg_color=131722&border_color=2A2E39&title_color=2962FF&icon_color=089981&text_color=D1D4DC)](https://github.com/Septoff21/ai-engineering-doctrine)
 
 </div>
 
@@ -65,8 +65,16 @@ My work emphasizes **zero look-ahead leakage**, **conservative broker-measured t
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=Septoff21&theme=dark&hide_border=true&bg_color=131722&title_color=2962FF&icon_color=089981&text_color=D1D4DC&show_icons=true&include_all_commits=true" height="165" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=Septoff21&theme=dark&bg_color=131722&border_color=2A2E39&title_color=2962FF&icon_color=089981&text_color=D1D4DC&show_icons=true&include_all_commits=true" height="165" alt="GitHub Stats" />
 &nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Septoff21&theme=dark&hide_border=true&layout=compact&bg_color=131722&title_color=2962FF&text_color=D1D4DC&langs_count=8" height="165" alt="Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Septoff21&theme=dark&bg_color=131722&border_color=2A2E39&title_color=2962FF&text_color=D1D4DC&langs_count=8" height="165" alt="Top Languages" />
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Septoff21/Septoff21/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Septoff21/Septoff21/output/github-contribution-grid-snake.svg"/>
+  <img alt="Contribution Graph" src="https://raw.githubusercontent.com/Septoff21/Septoff21/output/github-contribution-grid-snake.svg"/>
+</picture>
 
 </div>
